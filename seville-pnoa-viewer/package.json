@@ -1,0 +1,20 @@
+{
+  "name": "seville-pnoa-viewer",
+  "description": "A public 3D viewer for the PNOA tileset in Seville",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@arcgis/core": "^5.2.1",
+    "@arcgis/map-components": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.5"
+  }
+}

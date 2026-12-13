@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Seville in 3D using the public PNOA 3D Tiles service and ArcGIS Maps SDK for JavaScript."
+    />
+    <meta name="theme-color" content="#e8eee9" />
+    <title>Seville in 3D | PNOA Tiles</title>
+    <link rel="icon" href="data:;base64,=" />
+  </head>
+
+  <body>
+    <main class="viewer">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">3D</div>
+          <div>
+            <p class="eyebrow">Andalusia · Spain</p>
+            <h1>Seville in 3D</h1>
+            <p class="subtitle">Explore the PNOA mesh with ArcGIS Maps SDK for JavaScript</p>
+          </div>
+        </div>
+        <a
+          class="source-link"
+          href="https://servicios3d.idee.es/pnoa-ma/json/tileset.json"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View source ↗
+        </a>
+      </header>
+
+      <section class="scene-frame" aria-label="Interactive 3D scene">
+        <arcgis-scene id="scene" aria-label="3D view of Seville, Spain">
+          <arcgis-zoom slot="top-left"></arcgis-zoom>
+        </arcgis-scene>
+        <div id="scene-status" class="scene-status" role="status" aria-live="polite" data-state="loading">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="status-message">Loading PNOA 3D tiles…</span>
+        </div>
+        <div class="gesture-hint">Drag to pan · Scroll to zoom</div>
+      </section>
+
+      <footer class="footer">
+        <span>
+          Source: <a href="https://www.idee.es/" target="_blank" rel="noreferrer">PNOA 3D Tiles · IDEE</a>
+        </span>
+        <span>No sign-in required</span>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
