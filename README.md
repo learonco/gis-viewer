@@ -41,15 +41,18 @@ npm run preview
 - Drag in the scene to pan; right-click and drag to rotate the 3D view.
 - Scroll the mouse wheel or use the on-map **+ / −** controls to zoom.
 - On touch devices, use the scene's standard touch gestures.
+- Use **Place viewshed**, then click once in the scene to set the observer and again to set its viewing direction and range. Press **Esc** to finish or **Cancel placement** to cancel.
+- Select the viewshed's observer to edit it. Use **Clear viewshed** to remove it before placing another.
+- Visible areas are shown in green and occluded areas in red. Results can vary with the scene's level of detail as you zoom.
 - Use **View source** or the footer link to inspect the data provider's service.
 
-The layer status is shown in the lower-left of the scene. If the tileset cannot be loaded, the app displays an error there and logs the underlying SDK error to the browser console.
+The layer status is shown in the lower-left of the scene, and viewshed placement status is shown in its controls. If the tileset cannot be loaded, the app displays an error there and logs the underlying SDK error to the browser console.
 
 ## Implementation overview
 
-- `pnoa-viewer/src/main.ts` creates a `Map`, adds an `IntegratedMesh3DTilesLayer` configured with the public tileset URL, assigns the map to the `arcgis-scene` component, and navigates to the initial Seville camera viewpoint.
-- `pnoa-viewer/src/style.css` provides the responsive page layout and scene status presentation.
-- `pnoa-viewer/index.html` contains the scene component, zoom control, source link, and basic attribution.
+- `pnoa-viewer/src/main.ts` creates a `Map`, adds an `IntegratedMesh3DTilesLayer` configured with the public tileset URL, assigns the map to the `arcgis-scene` component, and navigates to the initial Seville camera viewpoint. It also adds a `ViewshedAnalysis` to the scene and manages interactive placement, editing, cancellation, and clearing.
+- `pnoa-viewer/src/style.css` provides the responsive page layout, scene status presentation, and viewshed controls.
+- `pnoa-viewer/index.html` contains the scene component, zoom control, viewshed controls, source link, and basic attribution.
 
 The ArcGIS basemap and ground are explicitly omitted, avoiding ArcGIS-hosted services and their separate access requirements. Navigation is provided by the SDK's scene view and zoom component.
 
@@ -60,6 +63,8 @@ The PNOA tileset index includes an entry named `AND_2025_41091_SEV` for Seville.
 ## References
 
 - [ArcGIS Maps SDK for JavaScript](https://developers.arcgis.com/javascript/latest/)
+- [ViewshedAnalysis](https://developers.arcgis.com/javascript/latest/references/core/analysis/ViewshedAnalysis/)
+- [Create and manage a viewshed analysis](https://developers.arcgis.com/javascript/latest/tutorials/create-and-manage-a-viewshed-analysis/)
 - [IntegratedMesh3DTilesLayer](https://developers.arcgis.com/javascript/latest/references/core/layers/IntegratedMesh3DTilesLayer/)
 - [Introduction to scenes (3D)](https://developers.arcgis.com/javascript/latest/scenes-3d/)
 - [PNOA 3D Tiles service](https://servicios3d.idee.es/pnoa-ma/json/tileset.json)

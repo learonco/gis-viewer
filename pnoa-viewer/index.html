@@ -37,6 +37,21 @@
         <arcgis-scene id="scene" aria-label="3D view of Seville, Spain">
           <arcgis-zoom slot="top-left"></arcgis-zoom>
         </arcgis-scene>
+        <aside class="viewshed-controls" role="group" aria-labelledby="viewshed-title">
+          <h2 id="viewshed-title">Viewshed</h2>
+          <div class="viewshed-actions">
+            <button id="place-viewshed" class="viewshed-primary" type="button" disabled>
+              Place viewshed
+            </button>
+            <button id="cancel-viewshed" type="button" hidden disabled>Cancel placement</button>
+            <button id="clear-viewshed" type="button" disabled>Clear viewshed</button>
+          </div>
+          <p id="viewshed-status" role="status" aria-live="polite">Waiting for the scene…</p>
+          <p class="viewshed-help">
+            Click once to place the observer, then click again to set direction and range. Press Esc to finish.
+            Visible areas are green; occluded areas are red.
+          </p>
+        </aside>
         <div id="scene-status" class="scene-status" role="status" aria-live="polite" data-state="loading">
           <span class="status-dot" aria-hidden="true"></span>
           <span id="status-message">Loading PNOA 3D tiles…</span>

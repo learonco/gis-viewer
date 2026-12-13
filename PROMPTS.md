@@ -27,3 +27,21 @@ User-submitted requests from this session, in chronological order.
 ## 5. Save the session prompts
 
 > save all the prompts in this session into PROMPTS.md
+
+## 6. Ask about visibility analysis
+
+> which tools does the arcgis maps js sdk offer to do visibility analysis?
+
+## 7. Plan viewshed capability
+
+> I want to implement the viewshed capability on the current app. Create a plan-viewshed.md at the root level with the implementation steps and acceptance criteria. Do not code yet.
+
+**Clarification response:** `simple` (place one viewshed interactively, edit it, and clear it)
+
+## 8. Approve and implement viewshed
+
+> I approve the plan. Implement the feature and update the README.md if required.
+
+## 9. Save the session prompts
+
+> save the prompts in this session into PROMPTS.md

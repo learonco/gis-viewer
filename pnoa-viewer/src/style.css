@@ -40,6 +40,7 @@ body {
 
 .topbar,
 .footer,
+.viewshed-controls,
 .scene-status,
 .gesture-hint {
   border: 1px solid rgb(255 255 255 / 72%);
@@ -139,6 +140,85 @@ arcgis-scene {
   display: block;
   width: 100%;
   height: 100%;
+}
+
+.viewshed-controls {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  right: 16px;
+  width: min(340px, calc(100% - 32px));
+  padding: 14px;
+  border-radius: 14px;
+  color: #294239;
+}
+
+.viewshed-controls h2 {
+  margin: 0 0 10px;
+  color: #183229;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.viewshed-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.viewshed-actions button {
+  min-height: 36px;
+  padding: 0 11px;
+  border: 1px solid #d5e0d9;
+  border-radius: 9px;
+  background: #fff;
+  color: #244b3d;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.viewshed-actions button:hover:not(:disabled) {
+  border-color: #9eb8a9;
+  background: #f0f6f1;
+}
+
+.viewshed-actions button:focus-visible {
+  outline: 3px solid #387a5e;
+  outline-offset: 2px;
+}
+
+.viewshed-actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.viewshed-actions .viewshed-primary {
+  border-color: #174b3a;
+  background: #174b3a;
+  color: #f3fbf5;
+}
+
+.viewshed-actions .viewshed-primary:hover:not(:disabled) {
+  border-color: #23644c;
+  background: #23644c;
+}
+
+.viewshed-actions [hidden] {
+  display: none;
+}
+
+.viewshed-controls p {
+  margin: 9px 0 0;
+  color: #52635c;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.viewshed-controls #viewshed-status {
+  color: #294239;
+  font-weight: 600;
 }
 
 .scene-status,
@@ -245,6 +325,13 @@ arcgis-scene {
 
   .scene-frame {
     border-radius: 15px;
+  }
+
+  .viewshed-controls {
+    top: 9px;
+    right: 9px;
+    width: min(340px, calc(100% - 18px));
+    padding: 11px;
   }
 
   .scene-status {
