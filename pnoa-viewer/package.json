@@ -1,5 +1,5 @@
 {
-  "name": "seville-pnoa-viewer",
+  "name": "pnoa-viewer",
   "description": "A public 3D viewer for the PNOA tileset in Seville",
   "private": true,
   "type": "module",

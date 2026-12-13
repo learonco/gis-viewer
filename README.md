@@ -22,7 +22,7 @@ No ArcGIS account, API key, or sign-in is required. The app does not load an Arc
 From the repository root:
 
 ```powershell
-cd seville-pnoa-viewer
+cd pnoa-viewer
 npm install
 npm run dev
 ```
@@ -47,9 +47,9 @@ The layer status is shown in the lower-left of the scene. If the tileset cannot 
 
 ## Implementation overview
 
-- `seville-pnoa-viewer/src/main.ts` creates a `Map`, adds an `IntegratedMesh3DTilesLayer` configured with the public tileset URL, assigns the map to the `arcgis-scene` component, and navigates to the initial Seville camera viewpoint.
-- `seville-pnoa-viewer/src/style.css` provides the responsive page layout and scene status presentation.
-- `seville-pnoa-viewer/index.html` contains the scene component, zoom control, source link, and basic attribution.
+- `pnoa-viewer/src/main.ts` creates a `Map`, adds an `IntegratedMesh3DTilesLayer` configured with the public tileset URL, assigns the map to the `arcgis-scene` component, and navigates to the initial Seville camera viewpoint.
+- `pnoa-viewer/src/style.css` provides the responsive page layout and scene status presentation.
+- `pnoa-viewer/index.html` contains the scene component, zoom control, source link, and basic attribution.
 
 The ArcGIS basemap and ground are explicitly omitted, avoiding ArcGIS-hosted services and their separate access requirements. Navigation is provided by the SDK's scene view and zoom component.
 

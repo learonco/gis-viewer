@@ -4,7 +4,7 @@
 
 ## Agreed specification
 
-- **Work target:** New web application in the current `gis-viewer` workspace. The app is in `seville-pnoa-viewer/`; this plan and the README are at the workspace root.
+- **Work target:** New web application in the current `gis-viewer` workspace. The app is in `pnoa-viewer/`; this plan and the README are at the workspace root.
 - **Delivery scope:** Lightweight prototype.
 - **Target platform and audience:** Browser-based web app for anonymous use. No ArcGIS sign-in.
 - **ArcGIS product context:** Use the ArcGIS Maps SDK for JavaScript, but do not depend on ArcGIS Online, ArcGIS Enterprise, or ArcGIS Location Platform content or services for the initial prototype.
